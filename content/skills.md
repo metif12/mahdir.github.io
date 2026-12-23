@@ -83,6 +83,7 @@
     - name: Pure functions
       note: "Scheduling as `(rules, conditions, now, state) -> Effect` so it is testable."
   proof:
+    - loom
     - fluxdm
 
 - domain: Learning in public
@@ -92,7 +93,7 @@
   skills:
     - name: V
       note: >-
-        Forty-eight merged pull requests into the compiler: `v mcp`, a Model
+        733 merged pull requests into the compiler: `v mcp`, a Model
         Context Protocol server built on V's own parser; `v clean`, `v mod why`,
         `v tool`, `v env`; a JSON5 parser and an experimental gRPC client.
         Writing a Lisp dialect in it turned up four language limits worth

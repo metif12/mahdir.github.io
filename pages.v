@@ -112,8 +112,9 @@ fn render_home(projects []Project) string {
 <section>
 <h2>Currently</h2>
 <ul class="bullets dim">
+<li>Building loom, a Plan 9-inspired microkernel in V.</li>
 <li>Building fluxdm, a terminal download manager in V.</li>
-<li>Learning V properly instead of skimming the docs.</li>
+<li>Contributing to the V compiler.</li>
 <li>Open to contract work &mdash; documentation, small features, and API work.</li>
 </ul>
 </section>
