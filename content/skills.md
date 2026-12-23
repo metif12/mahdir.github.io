@@ -20,7 +20,6 @@
       note: Semantic HTML first, focus management, labels tied to inputs.
   proof:
     - personal-site
-    - fluxget
 
 - domain: Backend
   blurb: >-
@@ -34,7 +33,7 @@
     - name: API design
       note: Idempotency, versioning, and errors a client can actually act on.
     - name: JSON-RPC
-      note: "aria2's engine boundary — batching calls so one poll is one request."
+      note: "Engine boundaries: batching calls so one poll is one request."
     - name: MCP
       note: "Model Context Protocol servers in Go: tools, schemas, stdio and streamable HTTP."
     - name: Language implementation
@@ -46,7 +45,7 @@
       note: Tests on the failure paths and on money, not on snapshot sprawl.
   proof:
     - personal-site
-    - fluxget
+    - fluxdm
     - blip
 
 - domain: Infrastructure
@@ -66,7 +65,7 @@
       note: Structured logs and the errors worth alerting on.
   proof:
     - personal-site
-    - fluxget
+    - fluxdm
 
 - domain: Systems and architecture
   blurb: >-
@@ -84,7 +83,7 @@
     - name: Pure functions
       note: "Scheduling as `(rules, conditions, now, state) -> Effect` so it is testable."
   proof:
-    - fluxget
+    - fluxdm
 
 - domain: Learning in public
   blurb: >-

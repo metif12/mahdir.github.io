@@ -2,7 +2,7 @@ module main
 
 import time
 
-const site_url = 'https://metif12.github.io'
+const site_url = 'https://mahdir.ir'
 const site_name = 'Mahdi Ramezaan Zaade'
 const site_role = 'Full-stack developer'
 const site_email = 'info@mahdir.ir'
@@ -112,7 +112,7 @@ fn render_home(projects []Project) string {
 <section>
 <h2>Currently</h2>
 <ul class="bullets dim">
-<li>Building Fluxget, an aria2 download manager in V.</li>
+<li>Building fluxdm, a terminal download manager in V.</li>
 <li>Learning V properly instead of skimming the docs.</li>
 <li>Open to contract work &mdash; documentation, small features, and API work.</li>
 </ul>
